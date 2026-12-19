@@ -5,6 +5,7 @@
   "main": "./src/index.ts",
   "compatibility_date": "2026-05-13",
   "workers_dev": false,
+  "preview_urls": false,
   "routes": [
     {
       "pattern": "count.champhoon.xyz/*",
