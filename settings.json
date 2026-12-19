@@ -2,10 +2,13 @@
   "defaults": {
     "theme": "gelbooru",
     "length": "auto",
-    "render": "auto"
+    "render": "auto",
+    "darkmode": "auto"
   },
   "api": {
+    "secret": "",
     "get": true,
+    "put": false,
     "delete": false
   },
   "index": {
