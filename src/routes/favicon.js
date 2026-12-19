@@ -8,6 +8,6 @@ export async function get(req, event) {
   return await genProxyResponse(
     req,
     event,
-    'https://api.champhoon.xyz/favicon/favicon-count.ico'
+    'https://cdn.dsrkafuu.net/favicon/favicon.ico'
   );
 }
