@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "moe-counter",
+  "account_id": "1c9558fa6af36b1506c9a49699d5683a",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-05-13",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "count.champhoon.xyz/*",
+      "zone_id": "ed6391209f3d457f7bcdc50577fbe2da"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "d261bfd196cf4a0793acd2b200a09df0"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

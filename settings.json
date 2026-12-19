@@ -1,12 +1,12 @@
 {
   "defaults": {
     "theme": "gelbooru",
-    "length": 7,
-    "render": "pixelated",
+    "length": "auto",
+    "render": "auto",
     "darkmode": "auto"
   },
   "api": {
-    "secret": "a84feff0-5fde-41d1-8812-c9dca3cc9e1a",
+    "secret": "",
     "get": true,
     "put": false,
     "delete": false
@@ -15,8 +15,8 @@
     "enabled": true
   },
   "ids": {
-    "dsrkafuu:demo": "Demo for GitHub & preview site.",
-    "dsrkafuu:home": "Personal blog & GitHub page.",
-    "dsrkafuu:itasha": "For itasha page counter usage."
+    "count": "count.champhoon.xyz",
+    "blog": "champhoon.xyz",
+    "index": "index.champhoon.xyz"
   }
 }
